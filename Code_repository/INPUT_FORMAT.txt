@@ -1,0 +1,42 @@
+INPUT FILE FORMAT FOR compute_forc_distribution.py
+==================================================
+
+The input is a plain-text file containing all the measured first-order
+reversal curves (FORCs) of one sample, one measurement configuration and one
+temperature, already processed (background slope subtracted, artefacts
+removed, etc.).
+
+1. Layout
+---------
+- Each FORC occupies a PAIR of columns: applied field H and magnetization M.
+
+      H_1   M_1   H_2   M_2   H_3   M_3   ...   H_n   M_n
+
+- Columns are separated by spaces or tabs.
+- Each column pair contains ONE FORC, from its reversal field H_r up to the
+  positive saturation field, in increasing order of H.
+- The FIRST value of each H column is the reversal field H_r of that FORC
+  (i.e. the first point of each FORC is measured at H = H_r).
+- FORCs have different numbers of points: shorter columns are padded with
+  NaN at the end (written as "nan" or "NaN").
+- The FORCs do not need to be sorted; they are sorted by H_r on reading.
+
+2. Units
+--------
+- H and H_r: any field unit, but the same for all columns (tesla, i.e. mu0*H,
+  was used in the paper). All field-like outputs (H, H_r, h_c, h_u, Delta h_u)
+  are given in the same unit.
+- M: any unit (emu, A m^2, normalized). rho is then given in M-units per
+  field-unit squared, and it is plotted normalized to its maximum.
+
+
+
+3. Recommendations
+------------------
+- Use an approximately constant step in H_r and in H. Gaps between FORCs
+  reduce the resolution along h_u (the Delta h_u profile has one point per
+  FORC).
+- Every FORC should end at (or close to) positive saturation.
+- Remove the first points of a FORC if they show instrumental settling
+  artefacts right after the field reversal, but keep the point at H = H_r.
+
