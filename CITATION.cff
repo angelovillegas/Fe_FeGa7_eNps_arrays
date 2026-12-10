@@ -4,10 +4,17 @@ title: "Code and data for: Effects of Ga-doping on magnetic anisotropy and rever
 type: dataset
 authors:
   - family-names: "Villegas"
-    given-names: "[Nombre]"
-    affiliation: "[Institución]"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
-  # agregar un bloque por cada coautor
+    given-names: "Angelo"
+    affiliation: "Facultad de Matemática, Astronomía, Física y Computación, Universidad Nacional de Córdoba; Instituto de Física Enrique Gaviola, CONICET, Córdoba, Argentina"
+  - family-names: "Pozo-López"
+    given-names: "Gabriela"
+    affiliation: "Facultad de Matemática, Astronomía, Física y Computación, Universidad Nacional de Córdoba; Instituto de Física Enrique Gaviola, CONICET, Córdoba, Argentina"
+  - family-names: "Urreta"
+    given-names: "Silvia E."
+    affiliation: "Facultad de Matemática, Astronomía, Física y Computación, Universidad Nacional de Córdoba, Córdoba, Argentina"
+  - family-names: "Bercoff"
+    given-names: "Paula G."
+    affiliation: "Facultad de Matemática, Astronomía, Física y Computación, Universidad Nacional de Córdoba; Instituto de Física Enrique Gaviola, CONICET, Córdoba, Argentina"
 repository-code: "https://github.com/angelovillegas/Fe_FeGa7_eNps_arrays"
 license: MIT
 version: v1.0.1
