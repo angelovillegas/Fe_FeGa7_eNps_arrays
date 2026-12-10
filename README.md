@@ -19,7 +19,7 @@ electrodeposition into AAO templates and characterized by XRD, SEM, VSM and FORC
 PA / PE: magnetic field applied parallel / perpendicular to the nanorod axis.
 
 ## How to cite
-See `CITATION.cff` or the Zenodo record: https://doi.org/[DOI]
+See `CITATION.cff` or the Zenodo record: https://doi.org/[DOI: 10.5281/zenodo.25029475]
 
 ## License
 MIT
